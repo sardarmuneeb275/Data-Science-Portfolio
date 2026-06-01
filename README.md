@@ -1,5 +1,4 @@
-# Data-Science-Portfolio
-Data Science, Machine Learning, Deep Learning, AI, Automation, and Data Visualization Projects
+
 # Hi 👋, I'm Muneeb ul Hassan
 
 ### Data Science Student | Machine Learning Engineer | AI Enthusiast | Data Visualization Specialist
