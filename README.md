@@ -1,5 +1,5 @@
 
-# Hi 👋, I'm Muneeb ul Hassan
+# Hi , I'm Muneeb ul Hassan
 
 ### Data Science Student | Machine Learning Engineer | AI Enthusiast | Data Visualization Specialist
 
@@ -9,18 +9,18 @@ I am a passionate Data Science student with expertise in Machine Learning, Deep 
 
 ---
 
-## 🚀 About Me
+## About Me
 
-* 🎓 Bachelor of Data Science Student
-* 🤖 Machine Learning & Deep Learning Practitioner
-* 📊 Data Visualization Expert (Power BI, Tableau)
-* ⚡ Automation Developer
-* 🧠 AI & Generative AI Enthusiast
-* 📈 Data Analytics & Business Intelligence
+*  Bachelor of Data Science Student
+*  Machine Learning & Deep Learning Practitioner
+*  Data Visualization Expert (Power BI, Tableau)
+*  Automation Developer
+*  AI & Generative AI Enthusiast
+*  Data Analytics & Business Intelligence
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Programming Languages
 
@@ -73,29 +73,29 @@ I am a passionate Data Science student with expertise in Machine Learning, Deep 
 
 ---
 
-## 📂 Featured Projects
+##  Featured Projects
 
-### 🤖 Machine Learning Projects
+###  Machine Learning Projects
 
 * Customer Churn Prediction
 * House Price Prediction
 * Credit Risk Analysis
 * Sales Forecasting
 
-### 🧠 Deep Learning Projects
+###  Deep Learning Projects
 
 * Facial Emotion Recognition
 * Image Classification
 * Object Detection
 * NLP Applications
 
-### 📊 Data Visualization Projects
+### Data Visualization Projects
 
 * Power BI Dashboards
 * Business Intelligence Reports
 * Interactive Data Analytics Dashboards
 
-### ⚙️ Automation Projects
+###  Automation Projects
 
 * Web Scraping Tools
 * Automated Reporting Systems
@@ -103,7 +103,7 @@ I am a passionate Data Science student with expertise in Machine Learning, Deep 
 
 ---
 
-## 📜 Certifications
+##  Certifications
 
 * Google Data Analytics Professional Certificate
 * Google Advanced Data Analytics Certificate
@@ -112,7 +112,7 @@ I am a passionate Data Science student with expertise in Machine Learning, Deep 
 
 ---
 
-## 📫 Connect With Me
+##  Connect With Me
 
 * LinkedIn: linkedin.com/in/muneeb-ul-hassan-22845027b
 * GitHub: github.com/sardarmuneeb275 
